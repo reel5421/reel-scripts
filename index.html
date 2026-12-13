@@ -1,105 +1,211 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reel Scripts — FiveM skripty</title>
-  <meta name="description" content="Reel Scripts — kvalitní FiveM skripty.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel – moje výtvory</title>
+<meta name="description" content="Vlastní FiveM skripty, UI a grafika pro roleplay servery.">
+<meta property="og:title" content="Reel – moje výtvory">
+<meta property="og:description" content="Vlastní FiveM skripty, UI a grafika pro roleplay servery.">
+<meta property="og:image" content="preview.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a href="#" class="logo">
-      <span class="reel" aria-hidden="true"></span>
-      <span>Reel<b>Scripts</b></span>
-    </a>
+<header>
+  <div class="wrap">
+    <span class="logo">reel<span class="dot">.</span></span>
     <nav>
-      <a href="#scripty">Skripty</a>
-      <a href="#proc">Proč my</a>
-      <a href="#instalace">Instalace</a>    </nav>
-  </header>
+      <a href="#skripty">Skripty</a>
+      <a href="#ostatni">Ostatní</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
 
-  <main>
-    <section class="hero">
-      <p class="tag mono">// FiveM resources</p>
-      <h1>Skripty, které<br><span class="accent">roztočí</span> tvůj server.</h1>
-      <p class="lead">Reel Scripts je sbírka optimalizovaných FiveM skriptů pro ESX, QBCore i standalone. Zdarma, open source a připravené k nasazení.</p>
-      <div class="hero-cta">
-        <a href="#scripty" class="btn">Prohlédnout skripty</a>
-        <a href="#instalace" class="btn btn-ghost">Jak nainstalovat →</a>
-      </div>
-      <dl class="stats">
-        <div><dt id="stat-repos">—</dt><dd>skriptů</dd></div>
-        <div><dt id="stat-stars">—</dt><dd>hvězdiček</dd></div>
-        <div><dt>0.00<small>ms</small></dt><dd>idle resmon</dd></div>
-      </dl>
-    </section>
+<main class="wrap">
 
-    <section id="scripty" class="section">
-      <div class="section-head">
-        <h2>Skripty</h2>
-        <div class="filters" role="tablist">
-          <button class="chip active" data-filter="all">Vše</button>
-          <button class="chip" data-filter="esx">ESX</button>
-          <button class="chip" data-filter="qbcore">QBCore</button>
-          <button class="chip" data-filter="standalone">Standalone</button>
-        </div>
-      </div>
-      <input id="search" class="search" type="search" placeholder="Hledat skript…" aria-label="Hledat skript">
-      <div id="grid" class="grid"></div>
-      <p id="empty" class="empty" hidden>Nic jsme nenašli.</p>
-    </section>
+  <section class="hero">
+    <div>
+      <p class="kicker">FiveM vývoj</p>
+      <h1>Moje výtvory</h1>
+      <p class="lead">Vlastní skripty, UI a grafika pro roleplay servery na Qboxu. Všechno psané od nuly, s čistým tmavým designem.</p>
+    </div>
+    <img class="hero-img" src="img/mdt.png" alt="Policejní MDT" data-gallery="img/mdt.png,img/mdt-plocha.png,img/dispatch.png,img/bodycam.png">
+  </section>
 
-    <section id="proc" class="section">
-      <h2>Proč Reel Scripts</h2>
-      <div class="features">
-        <article><span class="num mono">01</span><h3>Výkon na prvním místě</h3><p>Žádné zbytečné smyčky. Skripty běží v klidu na 0.00 ms a zátěž přichází jen když je potřeba.</p></article>
-        <article><span class="num mono">02</span><h3>Jednoduchý config</h3><p>Vše důležité najdeš v <code>config.lua</code> — přehledně, s komentáři a lokalizací.</p></article>
-        <article><span class="num mono">03</span><h3>Čitelný kód</h3><p>Přehledný, okomentovaný kód, který si snadno upravíš podle svého serveru.</p></article>
-        <article><span class="num mono">04</span><h3>Více frameworků</h3><p>Podpora ESX, QBCore i standalone verzí bez složitého přepisování.</p></article>
-      </div>
-    </section>
+  <section id="skripty">
+    <h2>Skripty <span class="count" data-count="skripty"></span></h2>
+    <div class="filters">
+      <button class="active" data-f="all">Vše</button>
+      <button data-f="police">Policie</button>
+      <button data-f="ui">UI</button>
+      <button data-f="gameplay">Gameplay</button>
+      <button data-f="admin">Admin</button>
+    </div>
 
-    <section id="instalace" class="section">
-      <h2>Instalace za minutu</h2>
-      <ol class="steps">
-        <li><span class="mono">01</span>Stáhni si skript.</li>
-        <li><span class="mono">02</span>Vlož složku do <code>resources/[reel]</code>.</li>
-        <li><span class="mono">03</span>Do <code>server.cfg</code> přidej řádek níže a restartuj server.</li>
-      </ol>
-      <div class="code">
-        <div class="code-bar"><span></span><span></span><span></span><em class="mono">server.cfg</em><button id="copy" class="copy mono">kopírovat</button></div>
-        <pre class="mono"><code id="code-snippet">ensure [reel]</code></pre>
-      </div>
-    </section>
-  </main>
+    <div class="grid" data-group="skripty">
+      <article class="card" data-tags="police ui">
+        <figure class="thumb" data-gallery="img/mdt.png,img/mdt-plocha.png,img/dispatch.png,img/bodycam.png"><img src="img/mdt.png" alt="reel-mdt" loading="lazy"><span class="more">4 obrázky</span></figure>
+        <div class="tag">reel-mdt</div>
+        <h3>Policejní MDT</h3>
+        <p>Tablet pro policii: pátrání po osobách a vozidlech, záznamy, trestní sazebník s kódy PC/VC, SOP a 10-kódy, služební čísla a přehled bodycam.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li><li>MySQL</li></ul>
+      </article>
 
-  <footer class="footer">
-    <p><b>Reel Scripts</b> · vytvořeno pro FiveM komunitu</p>
-    <p class="muted">Není spojeno s Rockstar Games ani Cfx.re.</p>
-  </footer>
+      <article class="card" data-tags="police gameplay">
+        <figure class="thumb" data-gallery="img/dispatch.png"><img src="img/dispatch.png" alt="reel-dispatch" loading="lazy"></figure>
+        <div class="tag">reel-dispatch</div>
+        <h3>Dispečink</h3>
+        <p>Vyskakovací okno s hovory, /911, volání služeb, panic button, automatická hlášení, blipy jednotek. Propojený s MDT přes exporty.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li></ul>
+      </article>
 
-  <template id="card-tpl">
-    <article class="card">
-      <div class="card-top">
-        <span class="fw mono"></span>
-        <span class="stars mono"></span>
-      </div>
-      <h3 class="name"></h3>
-      <p class="desc"></p>
-      <ul class="topics"></ul>
-      <div class="card-foot">
-        <span class="lang mono"></span>
-        <a class="link" target="_blank" rel="noopener">Zobrazit kód →</a>
-      </div>
-    </article>
-  </template>
+      <article class="card" data-tags="police">
+        <figure class="thumb" data-gallery="img/bodycam.png"><img src="img/bodycam.png" alt="reel-bodycam" loading="lazy"></figure>
+        <div class="tag">reel-bodycam</div>
+        <h3>Bodycam</h3>
+        <p>Overlay ve stylu Axon (REC, jméno, číslo odznaku, datum), sledování kamer kolegů pro vedení podle hodnosti.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li></ul>
+      </article>
 
-  <script src="script.js?v=3"></script>
+      <article class="card" data-tags="ui">
+        <figure class="thumb contain" data-gallery="img/hud-tacho.png,img/hud-staty.png"><img src="img/hud-tacho.png" alt="reel-hud" loading="lazy"><span class="more">2 obrázky</span></figure>
+        <div class="tag">reel-hud</div>
+        <h3>HUD</h3>
+        <p>Vlastní HUD se zdravím, jídlem, pitím, stresem, palivem a pásy. Editační režim s přetahováním prvků včetně čtvercové minimapy.</p>
+        <ul class="tech"><li>Lua</li><li>HTML/JS</li></ul>
+      </article>
+
+      <article class="card" data-tags="gameplay ui admin">
+        <figure class="thumb" data-gallery="img/drugs-crop.png,img/drugs2-crop.png,img/stoly-crop.png"><img src="img/drugs-crop.png" alt="reel-drugs" loading="lazy"><span class="more">3 obrázky</span></figure>
+        <div class="tag">reel-drugs</div>
+        <h3>Drogový systém</h3>
+        <p>Tabletový creator látek, stolů a překupníků, balicí minihry, efekty po užití, pokládací stoly, konvoje a zatýkání překupníků. 40+ vlastních ikon.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li><li>SVG</li></ul>
+      </article>
+
+      <article class="card" data-tags="gameplay">
+        <figure class="thumb" data-gallery="img/minihry.png"><img src="img/minihry.png" alt="reel-heists" loading="lazy"></figure>
+        <div class="tag">reel-heists</div>
+        <h3>Loupeže a minihry</h3>
+        <p>Hackovací minihry pro loupeže: termitová nálož, zámek dveří, trezor se stetoskopem a panel alarmu s dráty.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li></ul>
+      </article>
+
+      <article class="card" data-tags="admin gameplay">
+        <figure class="thumb empty"><span>/jobcreator</span></figure>
+        <div class="tag">reel-jobs</div>
+        <h3>Job creator</h3>
+        <p>Vytváření prací ve hře: služba, šatna, sklad, garáž, boss menu s náborem, povyšováním, platy a firemním účtem. Body se vybírají kurzorem.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li><li>MySQL</li></ul>
+      </article>
+
+      <article class="card" data-tags="police gameplay">
+        <figure class="thumb" data-gallery="img/nui.png"><img src="img/nui.png" alt="reel-licenses" loading="lazy"></figure>
+        <div class="tag">reel-licenses</div>
+        <h3>Licence a průkazy</h3>
+        <p>Občanka, řidičák a zbrojní průkaz jako předměty s fotkou hráče, napojené na MDT.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li></ul>
+      </article>
+
+      <article class="card" data-tags="admin">
+        <figure class="thumb empty"><span>/reelmenu</span></figure>
+        <div class="tag">reel-devmenu</div>
+        <h3>Dev menu</h3>
+        <p>Tablet pro majitele serveru s nástroji pro vývoj a správu.</p>
+        <ul class="tech"><li>Lua</li><li>NUI</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="ostatni">
+    <h2>Ostatní</h2>
+    <div class="grid">
+      <article class="card">
+        <figure class="thumb" data-gallery="img/liverky.png,img/loga.png"><img src="img/liverky.png" alt="Polepy" loading="lazy"><span class="more">2 obrázky</span></figure>
+        <div class="tag">grafika</div>
+        <h3>Polepy policejních aut</h3>
+        <p>Livery pro SASP (styl State Police) a BCSO (styl Sheriff) na 12 vozidlech, vlastní loga kreslená skriptem.</p>
+        <ul class="tech"><li>YTD</li><li>Node</li></ul>
+      </article>
+
+      <article class="card">
+        <figure class="thumb empty"><span>SASP</span></figure>
+        <div class="tag">web</div>
+        <h3>San Andreas State Police</h3>
+        <p>Web frakce s policejním manuálem, SOP a 10-kódy, ze kterého čerpá i MDT.</p>
+        <ul class="tech"><li>HTML</li><li>CSS</li></ul>
+      </article>
+
+      <article class="card">
+        <figure class="thumb empty"><span>NUI</span></figure>
+        <div class="tag">ui</div>
+        <h3>Redesigny NUI</h3>
+        <p>Úpravy vzhledu cizích skriptů (práce, banking, mechanik) do jednotného stylu serveru.</p>
+        <ul class="tech"><li>CSS</li><li>React</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact">
+    <h2>Kontakt</h2>
+    <p>Máš zájem o skript nebo úpravu? Napiš mi na Discord.</p>
+    <p class="handle">Discord: <strong>reel</strong></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> reel</div>
+</footer>
+
+<div class="lightbox" hidden>
+  <button class="lb-close" aria-label="Zavřít">×</button>
+  <button class="lb-prev" aria-label="Předchozí">‹</button>
+  <img alt="">
+  <button class="lb-next" aria-label="Další">›</button>
+  <div class="lb-count"></div>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // filtr
+  const cards = document.querySelectorAll('[data-group="skripty"] .card');
+  const count = document.querySelector('[data-count="skripty"]');
+  const update = () => { count.textContent = [...cards].filter(c => !c.hidden).length; };
+  document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    cards.forEach(c => c.hidden = b.dataset.f !== 'all' && !c.dataset.tags.split(' ').includes(b.dataset.f));
+    update();
+  }));
+  update();
+
+  // galerie
+  const lb = document.querySelector('.lightbox');
+  const lbImg = lb.querySelector('img');
+  const lbCount = lb.querySelector('.lb-count');
+  let list = [], idx = 0;
+  const show = () => {
+    lbImg.src = list[idx];
+    lbCount.textContent = list.length > 1 ? `${idx + 1} / ${list.length}` : '';
+    lb.querySelector('.lb-prev').hidden = lb.querySelector('.lb-next').hidden = list.length < 2;
+  };
+  const step = d => { idx = (idx + d + list.length) % list.length; show(); };
+  document.querySelectorAll('[data-gallery]').forEach(el => el.addEventListener('click', () => {
+    list = el.dataset.gallery.split(','); idx = 0; show(); lb.hidden = false;
+  }));
+  lb.querySelector('.lb-prev').onclick = e => { e.stopPropagation(); step(-1); };
+  lb.querySelector('.lb-next').onclick = e => { e.stopPropagation(); step(1); };
+  lb.onclick = e => { if (e.target === lb || e.target.classList.contains('lb-close')) lb.hidden = true; };
+  document.addEventListener('keydown', e => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') lb.hidden = true;
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+</script>
 </body>
 </html>
