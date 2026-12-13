@@ -1,4 +1,4 @@
-﻿# reel – moje výtvory
+# reel – moje výtvory
 
 Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 
@@ -20,4 +20,3 @@ Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 | reel-licenses | Občanka, řidičák a zbrojní průkaz s fotkou |
 | reel-devmenu | Dev menu pro majitele serveru |
 
-Další: polepy policejních aut (SASP, BCSO), web San Andreas State Police, redesigny NUI.
