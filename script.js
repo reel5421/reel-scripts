@@ -9,7 +9,13 @@
 const GITHUB_USER = "reel5421";
 
 // Repozitáře, které na webu nechceš zobrazit (např. tenhle web)
-const HIDE_REPOS = ["reel-scripts", `${GITHUB_USER}.github.io`];
+const HIDE_REPOS = [
+  "reel-scripts",
+  `${GITHUB_USER}.github.io`,
+  "San-Andreas-State-Troopers",
+  "SanAndreasStatePolice.org",
+  "SanAndreasStateTroopers",
+];
 
 // Ukázkové skripty — přepiš na své, pokud nechceš načítat z GitHubu
 const FALLBACK = [
@@ -86,7 +92,8 @@ async function load() {
           language: r.language,
           url: r.html_url,
         }));
-      if (mapped.length) scripts = mapped;
+      scripts = mapped; // i prázdný seznam — na živém webu neukazovat ukázkové skripty
+      empty.textContent = "Skripty se právě připravují — brzy tu budou.";
     } catch (e) {
       console.warn("GitHub API nedostupné, používám FALLBACK.", e);
     }
