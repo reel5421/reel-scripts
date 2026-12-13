@@ -37,9 +37,6 @@ const search = document.getElementById("search");
 let scripts = [];
 let filter = "all";
 
-const profileUrl = GITHUB_USER.startsWith("TVOJE") ? "https://github.com" : `https://github.com/${GITHUB_USER}`;
-document.getElementById("nav-github").href = profileUrl;
-document.getElementById("hero-github").href = profileUrl;
 
 const prettify = (s) => s
   .replace(/[-_]/g, " ")
