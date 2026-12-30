@@ -19,4 +19,8 @@ Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 | reel-jobs | Job creator a boss menu |
 | reel-licenses | Občanka, řidičák a zbrojní průkaz s fotkou |
 | reel-devmenu | Dev menu pro majitele serveru |
+| reel-nelegal | Loupeže domů, bank a převozů Gruppe 6, krádeže aut na zakázku, výroba a prodej drog. Vlastní tablet, minihry, zakázky a party |
+| reel-propplacer | Pokládání objektů a NPC do světa přímo ve hře. Ukládá se do databáze a vidí to všichni hráči |
+| reel_holster | Vlastní animace tasení a vracení pistole a držení krátké a dlouhé zbraně pro policii a sheriffa |
+| reel_radio | Vysílačka s vlastním vzhledem a kanály pro složky, hlas jde přes pma-voice |
 
