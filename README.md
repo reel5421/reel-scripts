@@ -14,10 +14,10 @@ Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 | reel-dispatch | Dispečink s hovory, /911, panic buttonem a blipy jednotek |
 | reel-bodycam | Bodycam overlay ve stylu Axon a sledování kamer |
 | reel-hud | HUD s editačním režimem a čtvercovou minimapou |
-| reel-drugs | Drogový systém s creatorem, minihrami, stoly a konvoji |
-| reel-heists | Hackovací minihry pro loupeže |
+| reel-nelegal/drogy | Drogový systém s creatorem, minihrami, stoly a konvoji |
+| reel-nelegal/loupeze | Minihry pro loupeže: trezor, vrtání, elektrická skříň, hackování, termit |
 | reel-jobs | Job creator a boss menu |
-| reel-licenses | Občanka, řidičák a zbrojní průkaz s fotkou |
+| reel-licenses | Občanka, řidičák a zbrojní průkaz s fotkou, zkoušky na úřadě |
 | reel-devmenu | Dev menu pro majitele serveru |
 | reel-nelegal | Loupeže domů, bank a převozů Gruppe 6, krádeže aut na zakázku, výroba a prodej drog. Vlastní tablet, minihry, zakázky a party |
 | reel-propplacer | Pokládání objektů a NPC do světa přímo ve hře. Ukládá se do databáze a vidí to všichni hráči |
