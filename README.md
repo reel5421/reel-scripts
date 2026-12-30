@@ -10,7 +10,7 @@ Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 
 | Skript | Popis |
 | --- | --- |
-| reel-mdt | Policejní MDT tablet: osoby, vozidla, reporty, zatykače, SOP a 10-kódy |
+| reel-mdt | Policejní MDT pro LSPD a LSSD: registry občanů, vozidel a zbraní, reporty, zatykače, mapa hovorů, věznice a bodycamy |
 | reel-dispatch | Dispečink s hovory, /911, panic buttonem a blipy jednotek |
 | reel-bodycam | Bodycam overlay ve stylu Axon a sledování kamer |
 | reel-hud | HUD s editačním režimem a čtvercovou minimapou |
