@@ -21,6 +21,7 @@ Vlastní FiveM skripty, UI a grafika pro roleplay servery na Qboxu.
 | reel-devmenu | Dev menu pro majitele serveru |
 | reel-nelegal | Loupeže domů, bank a převozů Gruppe 6, krádeže aut na zakázku, výroba a prodej drog. Vlastní tablet, minihry, zakázky a party |
 | reel-propplacer | Pokládání objektů a NPC do světa přímo ve hře. Ukládá se do databáze a vidí to všichni hráči |
+| reel-hudadmin | Nastavení HUDu pro celý server: výchozí styl, barvy a mapa, vypnutí prvků a zámky, které hráč nezmění. Doplněk k tuff-hud. |
 | reel_holster | Vlastní animace tasení a vracení pistole a držení krátké a dlouhé zbraně pro policii a sheriffa |
 | reel_radio | Vysílačka s vlastním vzhledem a kanály pro složky, hlas jde přes pma-voice |
 
